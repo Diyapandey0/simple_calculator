@@ -1,5 +1,5 @@
 """This module contains the calculator functions for the formulas square, tri, lazy caterer, and magic squares"""
-
+import math
 
 def squareNums(n):
     """Calculates the square"""
@@ -38,6 +38,20 @@ if __name__ == "__main__":
         "Enter a number to calculate the square, tri, lazy caterer, and magic squares numbers"
     )
     input_num = int(input())
+
+def hypotenuse(a, b):
+    """Calculates the hypotenuse of a right triangle given two legs a and b"""
+    return math.sqrt(a**2 + b**2)
+
+
+def celsius_to_fahrenheit(celsius):
+    """Converts a temperature in Celsius to Fahrenheit"""
+    return (celsius * 9 / 5) + 32
+
+
+def circle_area(radius):
+    """Calculates the area of a circle given its radius"""
+    return math.pi * radius**2
 
     result = run_calculator(input_formula, input_num)
     print(result)
